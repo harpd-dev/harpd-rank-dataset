@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-07T13:27:25.411Z",
+  "generatedAt": "2026-12-14T19:17:05.491Z",
   "origin": "https://harpd.com",
   "period": "2026-09",
-  "products": 1127,
+  "products": 1256,
   "categories": 28,
   "files": [
     {
       "path": "rankings/rank.json",
-      "bytes": 387208,
-      "sha256": "a1f0bc8c6ddbc3fe9591136ccf50c2a5cd805da2913984831a9edb46e23a75ab"
+      "bytes": 434254,
+      "sha256": "28b719f4afc21e208831f3cd7d0f8dd7355bc86b785e3e3c006a4a27f0b15e99"
     },
     {
       "path": "rankings/rank.csv",
-      "bytes": 161190,
-      "sha256": "6f64bd2d677358f0391ff2b735236162fc034189da3dc1cff28ccde480fdaa55"
+      "bytes": 182438,
+      "sha256": "786457c8c93ad317e102db56de3c726da18dce6c7bbf5789fe3635d7e5a8ea0a"
     },
     {
       "path": "rankings/categories.json",
       "bytes": 13345,
-      "sha256": "617968ab84aedb4e3d8aed61d884f7becc82a5db1534a921eef45e935361d5c9"
+      "sha256": "58fe6df404acb3cb73e5c1b83bf2baeb79829f35275f76461d400ee54a4e0781"
     },
     {
       "path": "rankings/top-products.json",
       "bytes": 67440,
-      "sha256": "a69b6466308f55f8cdf07e2f6094eda3333f221aebd61be096fee465261debef"
+      "sha256": "8f6e8a42f9f736fd45c0495861313edb82d96d27ee3ce409323fd2f98e836490"
     },
     {
       "path": "rankings/products.json",
-      "bytes": 675454,
-      "sha256": "a2000fe5acaf2d051e52ad2c1d61352639b9fdcdda1a30bbf60c0db5978bdd8f"
+      "bytes": 760370,
+      "sha256": "5b632e0159fa35793b661891fe3642aecbf866e3cab159fd6a5c46386f7100b9"
     },
     {
       "path": "rankings/market-index.json",
-      "bytes": 11869,
-      "sha256": "7a198ea49835cfc46f17f91d3db2bc96ca28a8a8e30fdb6f907d674b0ab55e82"
+      "bytes": 11873,
+      "sha256": "3f18b35cb7d2278a28f5c3714e3c51af0b75f64875392c01371c6529c9c1316d"
     },
     {
       "path": "rankings/rank-open-data.json",
@@ -43,22 +43,22 @@
     {
       "path": "rankings/rank-history.json",
       "bytes": 756,
-      "sha256": "6f2e5689ef31ef19ed5b5d82dc93811a8249f7b13ba25d4ee75ee74c3b8df0d3"
+      "sha256": "8add290323ce1296d1b3a75709f79d60b25b4e7e35d545fdc4d76d8df7d18c12"
     },
     {
       "path": "methodology/methodology.json",
       "bytes": 1546,
-      "sha256": "4b922c9cdd14c2229f22adfc65b7465aa622d631ab768f47250b8dc91a6da7cd"
+      "sha256": "e3c9b364b3ee1eb2e2e04b0ea993d5165bf5d3a2da2343c877a86e25d785f5ff"
     },
     {
       "path": "methodology/schema.json",
       "bytes": 7519,
-      "sha256": "1bd6a6d4c33cf7c36a6f25621f13cdb7f0c45c0c580fff6aee4be00c86befc23"
+      "sha256": "9b4cfe44b71d5d2abca618f3479281a7289094ee283fa27ce7ff24cb34341c26"
     },
     {
       "path": "research/research.json",
       "bytes": 2584,
-      "sha256": "2fc52ed08eaf0f79f13c7b925f47f18b5f9817f66b8a6def9b4caa50ea423256"
+      "sha256": "38b4e5bc38acc918560ea79f6f6d42767ddb16572eb5cd749ef4d7b536f4ac0c"
     },
     {
       "path": "snapshots/2026-09/rank.json",
